@@ -18,4 +18,4 @@
 - Communication
 
 ## Connect with me
-- LinkedIn: https://www.linkedin.com/in/vishu-thakur-446a3b382
+- LinkedIn: https://www.linkedin.com/in/vishal-dodiya-446a3b382
