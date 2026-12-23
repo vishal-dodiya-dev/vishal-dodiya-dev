@@ -1,4 +1,4 @@
-# Hi, I'm Vishu Thakur 👋
+# Hi, I'm Vishal Dodiya 👋
 
 🎓 BCA student at **Mandsaur University**
 🛡️ Aspiring **Cyber Security Analyst**
